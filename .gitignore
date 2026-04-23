@@ -1,0 +1,24 @@
+# Datos — archivos grandes, no se suben al repositorio
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# Archivos temporales
+.build_*.py
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
