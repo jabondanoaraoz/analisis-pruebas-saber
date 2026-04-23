@@ -1,5 +1,5 @@
 # Factores Socioeconómicos y Desempeño Académico en Colombia
-## Análisis de las Pruebas Saber 11 — ICFES
+## Análisis de las Pruebas Saber 11 - ICFES
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue) ![Licencia](https://img.shields.io/badge/Licencia-MIT-green) ![Estado](https://img.shields.io/badge/Estado-Completo-brightgreen)
 
@@ -11,7 +11,7 @@ Colombia enfrenta retos significativos en materia de equidad educativa. Las prue
 
 Este proyecto analiza ese registro para responder una pregunta central:
 
-> **¿Cómo influyen las características sociodemográficas de los estudiantes —nivel socioeconómico, acceso a tecnología, tipo de colegio y carga laboral— en su desempeño en las pruebas Saber 11?**
+> **¿Cómo influyen las características sociodemográficas de los estudiantes -nivel socioeconómico, acceso a tecnología, tipo de colegio y carga laboral- en su desempeño en las pruebas Saber 11?**
 
 ---
 
@@ -19,7 +19,7 @@ Este proyecto analiza ese registro para responder una pregunta central:
 
 | Campo | Detalle |
 |---|---|
-| Fuente | [ICFES — datos.gov.co](https://www.datos.gov.co) (API pública) |
+| Fuente | [ICFES - datos.gov.co](https://www.datos.gov.co) (API pública) |
 | Registros | ~206,000 estudiantes |
 | Variables | 78 columnas (características del colegio, estudiante y familia) |
 | Períodos | 4 semestres de evaluación (2018–2020) |
@@ -115,3 +115,11 @@ notebooks/03_herramienta.ipynb   →  lanza la herramienta interactiva
 ## Contexto académico
 
 Este proyecto fue desarrollado como parte del programa de **Maestría en Inteligencia Analítica de Datos (MIAD)** de la Universidad de los Andes, Colombia. Los datos son de acceso público y provienen del ICFES a través del portal datos.gov.co.
+
+---
+
+## Autor
+
+**Joaquín Abondano Araoz** - Data Analytics · AI & Automation · Strategic Planning
+
+[Website](https://joaquinabondano.com) · [LinkedIn](https://linkedin.com/in/joaquin-abondano) · [GitHub](https://github.com/jabondanoaraoz)

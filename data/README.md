@@ -8,8 +8,8 @@ Los archivos CSV **no están incluidos en el repositorio** por su tamaño. Sigue
 
 | Archivo | Tamaño | Descripción |
 |---|---|---|
-| `saber11.csv` | ~166 MB | Dataset completo — 4 períodos de evaluación, 78 variables |
-| `saber11_f.csv` | ~47 MB | Dataset procesado — generado automáticamente por `01_exploracion.ipynb` |
+| `saber11.csv` | ~166 MB | Dataset completo - 4 períodos de evaluación, 78 variables |
+| `saber11_f.csv` | ~47 MB | Dataset procesado - generado automáticamente por `01_exploracion.ipynb` |
 
 > `saber11_f.csv` se genera al ejecutar `notebooks/01_exploracion.ipynb`. Solo necesitas descargar `saber11.csv`.
 
@@ -17,7 +17,7 @@ Los archivos CSV **no están incluidos en el repositorio** por su tamaño. Sigue
 
 ## Cómo obtener `saber11.csv`
 
-### Opción A — API del ICFES (datos.gov.co)
+### Opción A - API del ICFES (datos.gov.co)
 
 La función `llamar_api()` en `notebooks/01_exploracion.ipynb` descarga los datos directamente desde la API pública del ICFES en [datos.gov.co](https://www.datos.gov.co).
 
@@ -30,10 +30,10 @@ Los datasets utilizados son:
 
 > **Nota:** los períodos de 2018 y 2019 fueron removidos del portal oficial. El archivo `saber11.csv` local incluye esos 4 períodos para reproducibilidad completa del análisis.
 
-### Opción B — Descarga manual
+### Opción B - Descarga manual
 
 Puedes buscar los datasets de resultados Saber 11 directamente en:
-- [datos.gov.co — búsqueda: "Saber 11"](https://www.datos.gov.co/browse?q=Saber+11&sortBy=relevance)
+- [datos.gov.co - búsqueda: "Saber 11"](https://www.datos.gov.co/browse?q=Saber+11&sortBy=relevance)
 
 Descarga los archivos de los períodos de interés y concaténalos con la misma estructura de columnas.
 
